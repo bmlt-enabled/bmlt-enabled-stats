@@ -5,7 +5,7 @@ Tags: bmlt, statistics, meetings, recovery, dashboard
 Requires at least: 5.8
 Tested up to: 6.4
 Stable tag: 1.0.0
-Requires PHP: 8.2
+Requires PHP: 8.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -82,6 +82,9 @@ The plugin provides three built-in themes (default, dark, compact). For further 
 7. Gutenberg block in the editor
 
 == Changelog ==
+
+= Unreleased =
+* Minimum PHP version is now 8.3
 
 = 1.0.0 =
 * Initial release

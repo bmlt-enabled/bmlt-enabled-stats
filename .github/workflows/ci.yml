@@ -17,7 +17,7 @@ jobs:
       - name: Setup PHP 🐫
         uses: shivammathur/setup-php@v2
         with:
-          php-version: 8.2
+          php-version: '8.3'
 
       - name: Validate composer.json and composer.lock 🎼
         id: composer-validate
@@ -29,6 +29,10 @@ jobs:
 
   test:
     runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        php-version: [ '8.3', '8.4', '8.5' ]
     steps:
       - name: Check out code 🛒
         uses: actions/checkout@v6
@@ -36,7 +40,7 @@ jobs:
       - name: Setup PHP 🐫
         uses: shivammathur/setup-php@v2
         with:
-          php-version: 8.2
+          php-version: ${{ matrix.php-version }}
           extensions: xdebug
           coverage: xdebug
 
@@ -67,7 +71,7 @@ jobs:
       - name: Setup PHP 🐫
         uses: shivammathur/setup-php@v2
         with:
-          php-version: 8.2
+          php-version: '8.3'
           extensions: xdebug
           coverage: xdebug
 
